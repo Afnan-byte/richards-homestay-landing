@@ -6,9 +6,10 @@ import Reveal from './Reveal';
 const CATEGORIES = [
   'All',
   'AC Rooms',
-  'Bedroom Interiors',
-  'Exterior View',
-  'Common Areas',
+  '4BHK',
+  '3BHK',
+  '5BHK',
+  '7BHK',
 ];
 
 export default function GallerySection() {
@@ -44,8 +45,8 @@ export default function GallerySection() {
             Explore Our Homestay
           </h2>
           <p className="mt-3 text-base text-timber-800/80">
-            Take a look inside our clean AC rooms, cozy bedroom interiors, welcoming
-            common areas, and homestay exterior.
+            Browse photos across our AC Rooms, 4BHK, 3BHK, 5BHK, and 7BHK
+            homestay spaces.
           </p>
         </Reveal>
 

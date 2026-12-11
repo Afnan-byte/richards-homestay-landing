@@ -86,7 +86,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="bg-cream-100/75 py-20 sm:py-24">
+    <section id="contact" className="bg-cream-50 py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-peach-500">
@@ -272,7 +272,7 @@ export default function ContactSection() {
                     type="tel"
                     value={form.phone}
                     onChange={handleChange('phone')}
-                    placeholder="e.g. +91 98765 43210"
+                    placeholder="e.g. +919187336744"
                     className={`mt-1.5 w-full rounded-xl border bg-cream-50/70 px-4 py-3 text-sm text-timber-900 placeholder:text-timber-700/40 focus:bg-white focus:outline-none focus:ring-2 ${
                       errors.phone
                         ? 'border-red-400 focus:ring-red-200'

@@ -6,36 +6,36 @@ A modern, responsive React + Vite + Tailwind CSS website for **Richard's Home St
 
 ```text
 ├── public/
-│   └── images/                  # Brand logo and homestay/room photographs
+│   └── images/                      # Brand logo and homestay/room photographs
 ├── src/
 │   ├── components/
-│   │   ├── AboutSection.jsx     # About Us section with highlights
-│   │   ├── ContactSection.jsx   # Contact info, Google Maps placeholder & validated inquiry form
-│   │   ├── FaqSection.jsx       # Interactive FAQ accordion
-│   │   ├── Footer.jsx           # Site footer with quick links & WhatsApp CTA
-│   │   ├── GallerySection.jsx   # Filterable responsive gallery & lightbox preview
-│   │   ├── Hero.jsx             # Hero banner with badge and CTAs
-│   │   ├── Navbar.jsx           # Sticky navigation bar with mobile hamburger menu
-│   │   ├── Reveal.jsx           # Subtle scroll-reveal wrapper
-│   │   └── WhyChooseUs.jsx      # Business feature cards
+│   │   ├── AboutSection.jsx         # About Us section with highlights
+│   │   ├── ContactSection.jsx       # Contact info, Google Map & validated inquiry form
+│   │   ├── Footer.jsx               # Site footer with quick links & WhatsApp CTA
+│   │   ├── GallerySection.jsx       # Filterable gallery (AC Rooms, 4BHK, 3BHK, 5BHK, 7BHK) & lightbox
+│   │   ├── GoogleReviewsSection.jsx # Google Reviews showcase & review link
+│   │   ├── Hero.jsx                 # Hero banner with CTAs
+│   │   ├── Navbar.jsx               # Sticky navigation bar with mobile hamburger menu
+│   │   └── Reveal.jsx               # Subtle scroll-reveal wrapper
 │   ├── config/
-│   │   └── siteConfig.js        # Central editable configuration for all business data
+│   │   └── siteConfig.js            # Central editable configuration for all business data
 │   ├── utils/
-│   │   └── whatsapp.js          # WhatsApp inquiry URL builder
+│   │   └── whatsapp.js              # WhatsApp inquiry URL builder
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
-└── index.html                   # SEO & Open Graph metadata
+├── vercel.json                      # Vercel Vite deployment configuration
+└── index.html                       # SEO & Open Graph metadata
 ```
 
 ## Editing Business Details
 
 All editable content lives in `src/config/siteConfig.js`:
 
-- **WhatsApp Number**: Update `contact.whatsappNumber` (country code + digits only, e.g. `919876543210`).
-- **Phone Number & Address**: Update `contact.phoneDisplay`, `contact.phoneHref`, `contact.addressLine1`, and `contact.addressLine2`.
-- **Google Maps**: Add your `contact.googleMapsLink` and optionally `contact.googleMapsEmbedUrl` to display an embedded map.
-- **FAQs & Gallery**: Edit `faqs` and `gallery` entries directly in `siteConfig.js`.
+- **WhatsApp & Phone Number**: Update `contact.phoneDisplay`, `contact.phoneHref`, and `contact.whatsappNumber`.
+- **Address & Google Maps**: Update `contact.addressLine1`, `contact.addressLine2`, `contact.googleMapsLink`, and `contact.googleMapsEmbedUrl`.
+- **Google Reviews**: Update `googleReviews.googleProfileUrl` and `googleReviews.items` with your verified Google Business Profile reviews.
+- **Gallery**: Edit `gallery` entries (`AC Rooms`, `4BHK`, `3BHK`, `5BHK`, `7BHK`) directly in `siteConfig.js`.
 - **Images**: Replace files in `public/images/` or update image paths in `siteConfig.js`.
 
 ## Scripts

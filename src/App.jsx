@@ -2,8 +2,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import AboutSection from './components/AboutSection';
 import GallerySection from './components/GallerySection';
-import WhyChooseUs from './components/WhyChooseUs';
-import FaqSection from './components/FaqSection';
+import GoogleReviewsSection from './components/GoogleReviewsSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
 
@@ -15,8 +14,7 @@ export default function App() {
         <Hero />
         <AboutSection />
         <GallerySection />
-        <WhyChooseUs />
-        <FaqSection />
+        <GoogleReviewsSection />
         <ContactSection />
       </main>
       <Footer />

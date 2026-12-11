@@ -1,4 +1,4 @@
-import { ArrowRight, MapPin, Snowflake } from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 
 export default function Hero() {
@@ -25,11 +25,6 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
         <div className="max-w-2xl">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-peach-300/45 bg-peach-200/20 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-peach-100 backdrop-blur-md sm:text-sm">
-            <Snowflake className="h-4 w-4 text-peach-300" aria-hidden="true" />
-            <span>{siteConfig.hero.badge}</span>
-          </div>
-
           <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
             {siteConfig.hero.heading}
           </h1>
