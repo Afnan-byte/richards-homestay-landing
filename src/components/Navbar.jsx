@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, Phone, X } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 
 export default function Navbar() {
@@ -50,8 +50,8 @@ export default function Navbar() {
           </div>
         </a>
 
-        {/* Desktop Links */}
-        <div className="hidden items-center gap-8 md:flex">
+        {/* Desktop Links + Visible Plain-Text Phone */}
+        <div className="hidden items-center gap-7 md:flex">
           {siteConfig.navLinks.map((link) => (
             <a
               key={link.href}
@@ -61,6 +61,13 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
+          <a
+            href={siteConfig.contact.phoneHref}
+            className="inline-flex items-center gap-1.5 rounded-full border border-timber-200 bg-white px-4 py-2 text-sm font-semibold text-timber-900 shadow-sm transition-colors hover:border-timber-800 hover:bg-cream-100"
+          >
+            <Phone className="h-4 w-4 text-timber-700" aria-hidden="true" />
+            <span>{siteConfig.contact.phoneDisplay}</span>
+          </a>
         </div>
 
         {/* Mobile Hamburger */}
@@ -94,6 +101,16 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
+          <div className="pt-2">
+            <a
+              href={siteConfig.contact.phoneHref}
+              onClick={handleLinkClick}
+              className="flex w-full items-center justify-center gap-2 rounded-xl border border-timber-200 bg-white px-5 py-3 text-base font-semibold text-timber-900 shadow-sm transition-colors hover:bg-cream-100"
+            >
+              <Phone className="h-4 w-4 text-timber-700" aria-hidden="true" />
+              <span>{siteConfig.contact.phoneDisplay}</span>
+            </a>
+          </div>
         </div>
       </div>
     </header>

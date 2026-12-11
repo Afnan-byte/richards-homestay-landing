@@ -1,4 +1,4 @@
-import { ExternalLink, Quote, Star } from 'lucide-react';
+import { ExternalLink, MapPin, MessageSquarePlus, Quote, Star } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import Reveal from './Reveal';
 
@@ -30,8 +30,7 @@ function GoogleLogoIcon() {
 }
 
 export default function GoogleReviewsSection() {
-  const { googleProfileUrl, ratingLabel, subtitle, items } =
-    siteConfig.googleReviews;
+  const { googleProfileUrl, subtitle, items } = siteConfig.googleReviews;
 
   return (
     <section id="reviews" className="bg-cream-100/75 py-20 sm:py-24">
@@ -43,18 +42,9 @@ export default function GoogleReviewsSection() {
                 <GoogleLogoIcon />
               </div>
               <div>
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <h2 className="font-display text-2xl font-extrabold tracking-tight text-timber-900 sm:text-3xl">
-                    Google Reviews
-                  </h2>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-peach-100 px-3 py-1 text-xs font-bold text-timber-900">
-                    <span>{ratingLabel}</span>
-                    <Star
-                      className="h-3.5 w-3.5 fill-peach-400 text-peach-500"
-                      aria-hidden="true"
-                    />
-                  </span>
-                </div>
+                <h2 className="font-display text-2xl font-extrabold tracking-tight text-timber-900 sm:text-3xl">
+                  Google Reviews
+                </h2>
                 <p className="mt-1 text-sm text-timber-800/80 sm:text-base">
                   {subtitle}
                 </p>
@@ -73,53 +63,116 @@ export default function GoogleReviewsSection() {
           </div>
         </Reveal>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {items.map((review, index) => (
-            <Reveal key={review.id} delay={index * 80}>
-              <article className="flex h-full flex-col justify-between rounded-3xl border border-cream-200 bg-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-peach-300 hover:shadow-soft">
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <div
-                      className="flex items-center gap-1"
-                      aria-label={`${review.rating} out of 5 stars`}
-                    >
-                      {Array.from({ length: review.rating }).map((_, idx) => (
-                        <Star
-                          key={idx}
-                          className="h-4 w-4 fill-peach-400 text-peach-400"
-                          aria-hidden="true"
-                        />
-                      ))}
+        {items.length > 0 ? (
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
+            {items.map((review, index) => (
+              <Reveal key={review.id} delay={index * 80}>
+                <article className="flex h-full flex-col justify-between rounded-3xl border border-cream-200 bg-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-peach-300 hover:shadow-soft">
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <div
+                        className="flex items-center gap-1"
+                        aria-label={`${review.rating} out of 5 stars`}
+                      >
+                        {Array.from({ length: review.rating }).map((_, idx) => (
+                          <Star
+                            key={idx}
+                            className="h-4 w-4 fill-peach-400 text-peach-400"
+                            aria-hidden="true"
+                          />
+                        ))}
+                      </div>
+                      <Quote
+                        className="h-5 w-5 text-peach-300"
+                        aria-hidden="true"
+                      />
                     </div>
-                    <Quote
-                      className="h-5 w-5 text-peach-300"
-                      aria-hidden="true"
-                    />
+
+                    <p className="mt-4 text-sm leading-relaxed text-timber-800/90 sm:text-base">
+                      &ldquo;{review.text}&rdquo;
+                    </p>
                   </div>
 
-                  <p className="mt-4 text-sm leading-relaxed text-timber-800/90 sm:text-base">
-                    &ldquo;{review.text}&rdquo;
+                  <div className="mt-6 flex items-center justify-between border-t border-cream-100 pt-4">
+                    <div>
+                      <p className="font-display text-sm font-bold text-timber-900">
+                        {review.author}
+                      </p>
+                      <p className="text-xs text-timber-600">{review.stayType}</p>
+                    </div>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-medium text-timber-600">
+                      <GoogleLogoIcon />
+                      <span>{review.timeAgo}</span>
+                    </span>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        ) : (
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <Reveal>
+              <div className="flex h-full flex-col justify-between rounded-3xl border border-cream-200 bg-white p-6 shadow-card sm:p-8">
+                <div>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-peach-100 px-3 py-1 text-xs font-semibold text-timber-800">
+                    <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+                    Google Business Profile
+                  </span>
+                  <h3 className="mt-4 font-display text-xl font-bold text-timber-900">
+                    Read Verified Guest Reviews on Google
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-timber-800/80 sm:text-base">
+                    Check live guest ratings, photos, and directions directly on
+                    our Google Business Profile for {siteConfig.brand.shortName}{' '}
+                    in {siteConfig.contact.addressLine2}.
                   </p>
                 </div>
-
-                <div className="mt-6 flex items-center justify-between border-t border-cream-100 pt-4">
-                  <div>
-                    <p className="font-display text-sm font-bold text-timber-900">
-                      {review.author}
-                    </p>
-                    <p className="text-xs text-timber-600">{review.stayType}</p>
-                  </div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-timber-600">
-                    <GoogleLogoIcon />
-                    <span>{review.timeAgo}</span>
-                  </span>
+                <div className="mt-6">
+                  <a
+                    href={googleProfileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-timber-800 px-5 py-2.5 text-sm font-semibold text-timber-900 transition-colors hover:bg-timber-800 hover:text-cream-50"
+                  >
+                    <span>Open Google Reviews</span>
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  </a>
                 </div>
-              </article>
+              </div>
             </Reveal>
-          ))}
-        </div>
+
+            <Reveal delay={80}>
+              <div className="flex h-full flex-col justify-between rounded-3xl border border-cream-200 bg-white p-6 shadow-card sm:p-8">
+                <div>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-peach-100 px-3 py-1 text-xs font-semibold text-timber-800">
+                    <MessageSquarePlus className="h-3.5 w-3.5" aria-hidden="true" />
+                    Guest Feedback
+                  </span>
+                  <h3 className="mt-4 font-display text-xl font-bold text-timber-900">
+                    Stayed With Us Recently?
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-timber-800/80 sm:text-base">
+                    Your feedback helps future travellers and families discover
+                    comfortable and affordable stays at{' '}
+                    {siteConfig.brand.shortName}.
+                  </p>
+                </div>
+                <div className="mt-6">
+                  <a
+                    href={googleProfileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full bg-peach-300 px-5 py-2.5 text-sm font-semibold text-timber-900 transition-colors hover:bg-peach-200"
+                  >
+                    <span>Leave a Google Review</span>
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        )}
       </div>
     </section>
   );
 }
-

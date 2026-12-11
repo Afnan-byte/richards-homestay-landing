@@ -1,4 +1,4 @@
-import { ArrowRight, MapPin } from 'lucide-react';
+import { ArrowRight, MapPin, Phone } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 
 export default function Hero() {
@@ -50,6 +50,17 @@ export default function Hero() {
               <span>Plan Your Stay</span>
             </a>
           </div>
+
+          <p className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-cream-100/95">
+            <Phone className="h-4 w-4 text-peach-300" aria-hidden="true" />
+            <span>Call us:</span>
+            <a
+              href={siteConfig.contact.phoneHref}
+              className="font-semibold text-white underline decoration-peach-300/70 underline-offset-4 hover:text-peach-200"
+            >
+              {siteConfig.contact.phoneDisplay}
+            </a>
+          </p>
         </div>
       </div>
     </section>

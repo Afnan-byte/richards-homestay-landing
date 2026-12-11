@@ -102,8 +102,8 @@ export default function ContactSection() {
         </Reveal>
 
         <div className="mt-12 grid gap-8 lg:grid-cols-12 lg:gap-10">
-          {/* Left: Contact Info + Map Placeholder */}
-          <Reveal className="flex flex-col gap-6 lg:col-span-5">
+          {/* Left: Contact Info + Map (kept at opacity-100 so crawlers always see the phone number) */}
+          <div className="flex flex-col gap-6 lg:col-span-5">
             <div className="rounded-3xl border border-cream-200 bg-white p-6 shadow-card sm:p-8">
               <h3 className="font-display text-2xl font-extrabold tracking-tight text-timber-900">
                 Get in Touch
@@ -214,10 +214,10 @@ export default function ContactSection() {
                 </div>
               )}
             </div>
-          </Reveal>
+          </div>
 
           {/* Right: Inquiry Form */}
-          <Reveal className="lg:col-span-7" delay={90}>
+          <div className="lg:col-span-7">
             <form
               onSubmit={handleSubmit}
               noValidate
@@ -426,7 +426,7 @@ export default function ContactSection() {
                 </button>
               </div>
             </form>
-          </Reveal>
+          </div>
         </div>
       </div>
     </section>

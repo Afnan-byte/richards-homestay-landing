@@ -21,11 +21,10 @@ export const siteConfig = {
   },
 
   contact: {
-    // Business contact details (no spaces or hyphens)
+    // Business contact details (E.164 format, no spaces or hyphens)
     phoneDisplay: '+919187336744',
     phoneHref: 'tel:+919187336744',
     whatsappNumber: '919187336744',
-    email: 'stay@richardshomestay.example',
     addressLine1: 'Amalloor - Manjadi Road',
     addressLine2: 'Manjadi, Kerala 689105',
     googleMapsLink:
@@ -116,38 +115,12 @@ export const siteConfig = {
   ],
 
   googleReviews: {
-    // Replace with your direct Google Business Profile review link
+    // Direct link to your Google Business Profile reviews
     googleProfileUrl:
       'https://www.google.com/maps/search/?api=1&query=Richard%27s+Home+Stay+Manjadi+Kerala+689105',
-    // Editable placeholder reviews — replace with your verified Google Reviews
-    ratingLabel: '5.0',
-    subtitle: 'Trusted hospitality for families, travellers, and group stays.',
-    items: [
-      {
-        id: 'rev-1',
-        author: 'Guest Review',
-        stayType: 'Family Stay',
-        rating: 5,
-        timeAgo: 'Recent stay',
-        text: 'Clean, peaceful AC rooms and very warm hospitality. A comfortable and affordable place to stay with family in Manjadi.',
-      },
-      {
-        id: 'rev-2',
-        author: 'Traveller Review',
-        stayType: 'Weekend Visit',
-        rating: 5,
-        timeAgo: 'Recent stay',
-        text: 'Well-maintained bedrooms, calm surroundings, and a convenient location on Amalloor - Manjadi Road. Felt right at home.',
-      },
-      {
-        id: 'rev-3',
-        author: 'Group Stay Review',
-        stayType: 'Group Stay',
-        rating: 5,
-        timeAgo: 'Recent stay',
-        text: 'Spacious rooms, spotless linens, and responsive hosts on WhatsApp. Great value for money for everyone travelling together.',
-      },
-    ],
+    subtitle: 'Read verified guest feedback or share your stay experience on Google.',
+    // Optional: add verified reviews copied from your Google Business Profile
+    items: [],
   },
 
   navLinks: [
