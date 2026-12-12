@@ -36,7 +36,7 @@ export const siteConfig = {
   hero: {
     heading: 'Comfortable Stay, Affordable Price.',
     subheading:
-      "Experience comfort, convenience, and warm hospitality at Richard's Home Stay. Your perfect place to relax and stay.",
+      "Comfortable AC rooms at just ₹1,350 — enjoy a clean, peaceful, and welcoming stay at Richard's Home Stay.",
     image: '/images/hero-room.jpg',
     imageAlt: "Bright and comfortable air-conditioned bedroom at Richard's Home Stay",
   },
