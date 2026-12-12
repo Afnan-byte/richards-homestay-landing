@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Menu, Phone, X } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 
-export default function Navbar() {
+export default function Navbar({ onNavigateSection }) {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -13,8 +13,12 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const handleLinkClick = () => {
+  const handleLinkClick = (e, href) => {
     setIsOpen(false);
+    if (onNavigateSection) {
+      e.preventDefault();
+      onNavigateSection(href);
+    }
   };
 
   return (
@@ -31,9 +35,9 @@ export default function Navbar() {
       >
         {/* Brand */}
         <a
-          href="#home"
+          href="/#home"
           className="group flex items-center gap-3 focus:outline-none"
-          onClick={handleLinkClick}
+          onClick={(e) => handleLinkClick(e, '#home')}
         >
           <img
             src={siteConfig.brand.logo}
@@ -55,7 +59,8 @@ export default function Navbar() {
           {siteConfig.navLinks.map((link) => (
             <a
               key={link.href}
-              href={link.href}
+              href={`/${link.href}`}
+              onClick={(e) => handleLinkClick(e, link.href)}
               className="text-sm font-semibold text-timber-800 transition-colors hover:text-peach-500"
             >
               {link.label}
@@ -94,8 +99,8 @@ export default function Navbar() {
           {siteConfig.navLinks.map((link) => (
             <a
               key={link.href}
-              href={link.href}
-              onClick={handleLinkClick}
+              href={`/${link.href}`}
+              onClick={(e) => handleLinkClick(e, link.href)}
               className="block rounded-xl px-3.5 py-2.5 text-base font-medium text-timber-900 transition-colors hover:bg-cream-100"
             >
               {link.label}
@@ -104,7 +109,7 @@ export default function Navbar() {
           <div className="pt-2">
             <a
               href={siteConfig.contact.phoneHref}
-              onClick={handleLinkClick}
+              onClick={() => setIsOpen(false)}
               className="flex w-full items-center justify-center gap-2 rounded-xl border border-timber-200 bg-white px-5 py-3 text-base font-semibold text-timber-900 shadow-sm transition-colors hover:bg-cream-100"
             >
               <Phone className="h-4 w-4 text-timber-700" aria-hidden="true" />

@@ -2,7 +2,7 @@
  * Central Business Configuration for Richard's Home Stay & Affordable AC Rooms
  * ---------------------------------------------------------------------------
  * Edit this file to update phone numbers, WhatsApp number, address,
- * gallery items, Google reviews, and images across the site.
+ * category galleries, Google reviews, and images across the site.
  */
 
 export const siteConfig = {
@@ -55,76 +55,159 @@ export const siteConfig = {
     imageAlt: "Warm and welcoming reception lounge at Richard's Home Stay",
   },
 
-  gallery: [
+  // Dedicated gallery sections (clicking any thumbnail opens /gallery/<slug>)
+  galleryCategories: [
     {
-      id: 'gal-ac-1',
-      title: 'Standard AC Room',
-      category: 'AC Rooms',
-      image: '/images/room-standard-ac.jpg',
-      alt: 'Clean Standard AC bedroom interior',
+      slug: 'ac-rooms',
+      title: 'AC Rooms',
+      description:
+        'Clean, peaceful air-conditioned rooms designed for restful and affordable stays.',
+      coverImage: '/images/room-standard-ac.jpg',
+      coverAlt: 'AC Rooms cover thumbnail',
+      photos: [
+        {
+          id: 'ac-1',
+          title: 'Standard AC Room',
+          image: '/images/room-standard-ac.jpg',
+          alt: 'Clean Standard AC bedroom interior',
+        },
+        {
+          id: 'ac-2',
+          title: 'Deluxe AC Room',
+          image: '/images/room-deluxe-ac.jpg',
+          alt: 'Spacious Deluxe AC bedroom with natural light',
+        },
+        {
+          id: 'ac-3',
+          title: 'Master AC Bedroom',
+          image: '/images/hero-room.jpg',
+          alt: 'Comfortable air-conditioned master bedroom',
+        },
+        {
+          id: 'ac-4',
+          title: 'Fresh AC Room Details',
+          image: '/images/gallery-bedroom-detail.jpg',
+          alt: 'Neatly prepared AC bedroom with fresh towels',
+        },
+      ],
     },
     {
-      id: 'gal-ac-2',
-      title: 'Deluxe AC Room',
-      category: 'AC Rooms',
-      image: '/images/room-deluxe-ac.jpg',
-      alt: 'Spacious Deluxe AC bedroom with soft natural lighting',
+      slug: '4bhk',
+      title: '4BHK',
+      description:
+        'Spacious 4BHK homestay spaces ideal for families and medium-sized groups.',
+      coverImage: '/images/about-homestay.jpg',
+      coverAlt: '4BHK homestay gallery cover thumbnail',
+      photos: [
+        {
+          id: '4bhk-1',
+          title: '4BHK Lounge & Veranda',
+          image: '/images/about-homestay.jpg',
+          alt: '4BHK homestay living area and welcoming veranda',
+        },
+        {
+          id: '4bhk-2',
+          title: '4BHK Master Suite',
+          image: '/images/hero-room.jpg',
+          alt: '4BHK air-conditioned master bedroom',
+        },
+        {
+          id: '4bhk-3',
+          title: '4BHK Common Dining Area',
+          image: '/images/gallery-common.jpg',
+          alt: '4BHK common dining and sitting area',
+        },
+      ],
     },
     {
-      id: 'gal-4bhk-1',
-      title: '4BHK Lounge & Veranda',
-      category: '4BHK',
-      image: '/images/about-homestay.jpg',
-      alt: '4BHK homestay living area and welcoming veranda',
+      slug: '3bhk',
+      title: '3BHK',
+      description:
+        'Comfortable 3BHK accommodation tailored for family trips and relaxed stays.',
+      coverImage: '/images/room-family-ac.jpg',
+      coverAlt: '3BHK homestay gallery cover thumbnail',
+      photos: [
+        {
+          id: '3bhk-1',
+          title: '3BHK Family Bedroom',
+          image: '/images/room-family-ac.jpg',
+          alt: 'Spacious 3BHK Family AC Room interior',
+        },
+        {
+          id: '3bhk-2',
+          title: '3BHK Bedroom Interior',
+          image: '/images/gallery-bedroom-detail.jpg',
+          alt: '3BHK neatly prepared bed with fresh linens',
+        },
+        {
+          id: '3bhk-3',
+          title: '3BHK AC Bedroom',
+          image: '/images/room-standard-ac.jpg',
+          alt: '3BHK clean air-conditioned bedroom',
+        },
+      ],
     },
     {
-      id: 'gal-4bhk-2',
-      title: '4BHK Master Suite',
-      category: '4BHK',
-      image: '/images/hero-room.jpg',
-      alt: '4BHK air-conditioned master bedroom',
+      slug: '5bhk',
+      title: '5BHK',
+      description:
+        'Generous 5BHK layout with comfortable rooms and welcoming shared spaces.',
+      coverImage: '/images/gallery-common.jpg',
+      coverAlt: '5BHK homestay gallery cover thumbnail',
+      photos: [
+        {
+          id: '5bhk-1',
+          title: '5BHK Dining & Lounge',
+          image: '/images/gallery-common.jpg',
+          alt: '5BHK bright common dining and sitting area',
+        },
+        {
+          id: '5bhk-2',
+          title: '5BHK Family Suite',
+          image: '/images/room-family-ac.jpg',
+          alt: '5BHK spacious air-conditioned family bedroom',
+        },
+        {
+          id: '5bhk-3',
+          title: '5BHK Deluxe AC Room',
+          image: '/images/room-deluxe-ac.jpg',
+          alt: '5BHK comfortable deluxe AC room',
+        },
+      ],
     },
     {
-      id: 'gal-3bhk-1',
-      title: '3BHK Family Room',
-      category: '3BHK',
-      image: '/images/room-family-ac.jpg',
-      alt: 'Spacious 3BHK Family AC Room interior',
-    },
-    {
-      id: 'gal-3bhk-2',
-      title: '3BHK Bedroom Interior',
-      category: '3BHK',
-      image: '/images/gallery-bedroom-detail.jpg',
-      alt: '3BHK neatly prepared bed with fresh towels',
-    },
-    {
-      id: 'gal-5bhk-1',
-      title: '5BHK Dining & Lounge',
-      category: '5BHK',
-      image: '/images/gallery-common.jpg',
-      alt: '5BHK bright common dining and sitting area',
-    },
-    {
-      id: 'gal-5bhk-2',
-      title: '5BHK Family Bedroom',
-      category: '5BHK',
-      image: '/images/room-family-ac.jpg',
-      alt: '5BHK spacious air-conditioned family bedroom',
-    },
-    {
-      id: 'gal-7bhk-1',
-      title: '7BHK Full Property View',
-      category: '7BHK',
-      image: '/images/gallery-exterior.jpg',
-      alt: "7BHK exterior view of Richard's Home Stay",
-    },
-    {
-      id: 'gal-7bhk-2',
-      title: '7BHK Veranda & Reception',
-      category: '7BHK',
-      image: '/images/about-homestay.jpg',
-      alt: "7BHK welcoming veranda and lounge at Richard's Home Stay",
+      slug: '7bhk',
+      title: '7BHK',
+      description:
+        'Full 7BHK homestay accommodation for large families, events, and group stays.',
+      coverImage: '/images/gallery-exterior.jpg',
+      coverAlt: '7BHK homestay gallery cover thumbnail',
+      photos: [
+        {
+          id: '7bhk-1',
+          title: '7BHK Property Exterior',
+          image: '/images/gallery-exterior.jpg',
+          alt: "7BHK exterior view of Richard's Home Stay",
+        },
+        {
+          id: '7bhk-2',
+          title: '7BHK Veranda & Reception',
+          image: '/images/about-homestay.jpg',
+          alt: "7BHK welcoming veranda and lounge at Richard's Home Stay",
+        },
+        {
+          id: '7bhk-3',
+          title: '7BHK Common Dining Area',
+          image: '/images/gallery-common.jpg',
+          alt: '7BHK spacious common dining and gathering area',
+        },
+        {
+          id: '7bhk-4',
+          title: '7BHK Group AC Suite',
+          image: '/images/room-family-ac.jpg',
+          alt: '7BHK spacious air-conditioned group bedroom',
+        },
+      ],
     },
   ],
 

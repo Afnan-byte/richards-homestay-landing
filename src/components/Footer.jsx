@@ -2,8 +2,15 @@ import { MapPin, MessageCircle, Phone } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
-export default function Footer() {
+export default function Footer({ onNavigateSection }) {
   const currentYear = new Date().getFullYear();
+
+  const handleNavClick = (e, href) => {
+    if (onNavigateSection) {
+      e.preventDefault();
+      onNavigateSection(href);
+    }
+  };
 
   return (
     <footer className="bg-timber-900 text-cream-100">
@@ -11,7 +18,11 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-12">
           {/* Brand */}
           <div className="md:col-span-5">
-            <a href="#home" className="inline-flex items-center gap-3">
+            <a
+              href="/#home"
+              onClick={(e) => handleNavClick(e, '#home')}
+              className="inline-flex items-center gap-3"
+            >
               <img
                 src={siteConfig.brand.logo}
                 alt={`${siteConfig.brand.shortName} logo`}
@@ -51,7 +62,8 @@ export default function Footer() {
               {siteConfig.navLinks.map((link) => (
                 <li key={link.href}>
                   <a
-                    href={link.href}
+                    href={`/${link.href}`}
+                    onClick={(e) => handleNavClick(e, link.href)}
                     className="text-sm text-cream-100/85 transition-colors hover:text-peach-200"
                   >
                     {link.label}
