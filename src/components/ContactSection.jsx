@@ -171,8 +171,9 @@ export default function ContactSection() {
                     title={`${siteConfig.brand.shortName} Location`}
                     src={siteConfig.contact.googleMapsEmbedUrl}
                     className="h-64 w-full flex-1 border-0"
+                    allowFullScreen
                     loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
+                    referrerPolicy="strict-origin-when-cross-origin"
                   />
                   <div className="flex flex-wrap items-center justify-between gap-2 border-t border-cream-200 bg-cream-50/70 px-4 py-3 sm:px-5">
                     <span className="text-xs font-medium text-timber-800">

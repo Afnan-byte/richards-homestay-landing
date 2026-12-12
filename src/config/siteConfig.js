@@ -26,12 +26,13 @@ export const siteConfig = {
     phoneDisplay: '+919187336744',
     phoneHref: 'tel:+919187336744',
     whatsappNumber: '919187336744',
-    addressLine1: 'Amalloor - Manjadi Road',
-    addressLine2: 'Manjadi, Thiruvalla, Kerala 689105',
+    addressLine1:
+      'Amaloor Residents Association Housing Colony, Amalloor- Manjadi Rd',
+    addressLine2: 'Manjadi, Thiruvalla, Keralam 689105',
     googleMapsLink:
-      'https://www.google.com/maps/search/?api=1&query=Amalloor+Manjadi+Road,+Manjadi,+Thiruvalla,+Kerala+689105',
+      'https://www.google.com/maps/search/?api=1&query=Amaloor+Residents+Association+Housing+Colony,+Amalloor-+Manjadi+Rd,+Manjadi,+Thiruvalla,+Keralam+689105',
     googleMapsEmbedUrl:
-      'https://maps.google.com/maps?q=Amalloor%20Manjadi%20Road,%20Manjadi,%20Thiruvalla,%20Kerala%20689105&t=&z=15&ie=UTF8&iwloc=&output=embed',
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3936.361996276638!2d76.5898967!3d9.3895917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0627d69a52f35b%3A0x5ca600b2818264d6!2sRichard's%20Home%20Stay%20%26%20Affordable%20AC%20Rooms!5e0!3m2!1sen!2sin!4v1797048745506!5m2!1sen!2sin",
   },
 
   hero: {
@@ -224,7 +225,7 @@ export const siteConfig = {
   googleReviews: {
     // Direct link to your Google Business Profile reviews
     googleProfileUrl:
-      'https://www.google.com/maps/search/?api=1&query=Richards+Homestay+Thiruvalla+Manjadi+Kerala+689105',
+      "https://www.google.com/maps/search/?api=1&query=Richard's+Home+Stay+%26+Affordable+AC+Rooms,+Manjadi,+Thiruvalla,+Keralam+689105",
     subtitle: 'Read verified guest feedback or share your stay experience on Google.',
     // Optional: add verified reviews copied from your Google Business Profile
     items: [],
