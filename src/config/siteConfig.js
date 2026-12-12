@@ -5,6 +5,94 @@
  * category galleries, Google reviews, and images across the site.
  */
 
+const buildFolderPhotos = (folder, files, titlePrefix) =>
+  files.map((file, idx) => ({
+    id: `${folder.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${idx + 1}`,
+    title: `${titlePrefix} — Photo ${idx + 1}`,
+    image: encodeURI(`/images/gallery/${folder}/${file}`),
+    alt: `${titlePrefix} photo ${idx + 1} at Richards Homestay -Thiruvalla`,
+  }));
+
+const AC_ROOM_FILES = [
+  'WhatsApp Image 2026-12-12 at 4.14.54 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.14.55 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.14.55 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.55 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.56 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.14.57 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.14.57 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.57 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.58 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.14.58 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.58 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.58 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.14.59 PM.webp',
+];
+
+const TWO_THREE_BHK_FILES = [
+  'WhatsApp Image 2026-12-12 at 4.24.08 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.24.08 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.08 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.08 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.09 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.24.09 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.09 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.09 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.10 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.24.10 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.10 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.10 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.24.11 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.24.11 PM (1).webp',
+];
+
+const FOUR_BHK_FILES = [
+  'WhatsApp Image 2026-12-12 at 4.28.15 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.28.15 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.28.16 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.28.16 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.28.16 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.28.16 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.28.17 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.28.17 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.28.17 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.28.18 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.28.18 PM (1).webp',
+];
+
+const SEVEN_BHK_FILES = [
+  'WhatsApp Image 2026-12-12 at 4.32.00 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.00 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.00 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.00 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.01 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.01 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.01 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.01 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.02 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.02 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.03 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.04 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.04 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.04 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.04 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.05 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.05 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.05 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.06 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.06 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.06 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.06 PM (3).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.07 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.07 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.08 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.08 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.08 PM (2).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.09 PM.webp',
+  'WhatsApp Image 2026-12-12 at 4.32.09 PM (1).webp',
+  'WhatsApp Image 2026-12-12 at 4.32.09 PM (2).webp',
+];
+
 export const siteConfig = {
   brand: {
     shortName: 'Richards Homestay -Thiruvalla',
@@ -40,7 +128,8 @@ export const siteConfig = {
     subheading:
       'Comfortable AC rooms at just ₹1,350 — enjoy a clean, peaceful, and welcoming stay at Richards Homestay -Thiruvalla.',
     image: '/images/hero-room.jpg',
-    imageAlt: 'Bright and comfortable air-conditioned bedroom at Richards Homestay -Thiruvalla',
+    imageAlt:
+      'Bright and comfortable air-conditioned bedroom at Richards Homestay -Thiruvalla',
   },
 
   about: {
@@ -54,10 +143,11 @@ export const siteConfig = {
       'Essential facilities and attentive host hospitality',
     ],
     image: '/images/about-homestay.jpg',
-    imageAlt: 'Warm and welcoming reception lounge at Richards Homestay -Thiruvalla',
+    imageAlt:
+      'Warm and welcoming reception lounge at Richards Homestay -Thiruvalla',
   },
 
-  // Dedicated gallery sections (clicking any thumbnail opens /gallery/<slug>)
+  // Dedicated gallery sections powered by public/images/gallery folders
   galleryCategories: [
     {
       slug: 'ac-rooms',
@@ -65,34 +155,11 @@ export const siteConfig = {
       priceLabel: '₹1,350 / day',
       description:
         'Affordable AC rooms at ₹1,350 per day — clean, peaceful, and designed for restful stays.',
-      coverImage: '/images/room-standard-ac.jpg',
-      coverAlt: 'AC Rooms cover thumbnail',
-      photos: [
-        {
-          id: 'ac-1',
-          title: 'Standard AC Room',
-          image: '/images/room-standard-ac.jpg',
-          alt: 'Clean Standard AC bedroom interior',
-        },
-        {
-          id: 'ac-2',
-          title: 'Deluxe AC Room',
-          image: '/images/room-deluxe-ac.jpg',
-          alt: 'Spacious Deluxe AC bedroom with natural light',
-        },
-        {
-          id: 'ac-3',
-          title: 'Master AC Bedroom',
-          image: '/images/hero-room.jpg',
-          alt: 'Comfortable air-conditioned master bedroom',
-        },
-        {
-          id: 'ac-4',
-          title: 'Fresh AC Room Details',
-          image: '/images/gallery-bedroom-detail.jpg',
-          alt: 'Neatly prepared AC bedroom with fresh towels',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/AC Rooms/WhatsApp Image 2026-12-12 at 4.14.54 PM.webp'
+      ),
+      coverAlt: 'AC Rooms cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('AC Rooms', AC_ROOM_FILES, 'AC Rooms'),
     },
     {
       slug: '2bhk',
@@ -100,28 +167,11 @@ export const siteConfig = {
       priceLabel: '₹2,950 / day',
       description:
         'Cozy, well-maintained 2BHK accommodation at ₹2,950 per day, ideal for couples and small families.',
-      coverImage: '/images/room-deluxe-ac.jpg',
-      coverAlt: '2BHK homestay gallery cover thumbnail',
-      photos: [
-        {
-          id: '2bhk-1',
-          title: '2BHK Master AC Bedroom',
-          image: '/images/room-deluxe-ac.jpg',
-          alt: '2BHK air-conditioned master bedroom',
-        },
-        {
-          id: '2bhk-2',
-          title: '2BHK Second Bedroom',
-          image: '/images/room-standard-ac.jpg',
-          alt: '2BHK comfortable second bedroom',
-        },
-        {
-          id: '2bhk-3',
-          title: '2BHK Lounge Area',
-          image: '/images/about-homestay.jpg',
-          alt: '2BHK welcoming lounge area',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/2bhk-3bhk/WhatsApp Image 2026-12-12 at 4.24.08 PM.webp'
+      ),
+      coverAlt: '2BHK cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('2bhk-3bhk', TWO_THREE_BHK_FILES, '2BHK'),
     },
     {
       slug: '3bhk',
@@ -129,28 +179,11 @@ export const siteConfig = {
       priceLabel: '₹3,450 / day',
       description:
         'Comfortable 3BHK accommodation at ₹3,450 per day, tailored for family trips and relaxed stays.',
-      coverImage: '/images/room-family-ac.jpg',
-      coverAlt: '3BHK homestay gallery cover thumbnail',
-      photos: [
-        {
-          id: '3bhk-1',
-          title: '3BHK Family Bedroom',
-          image: '/images/room-family-ac.jpg',
-          alt: 'Spacious 3BHK Family AC Room interior',
-        },
-        {
-          id: '3bhk-2',
-          title: '3BHK Bedroom Interior',
-          image: '/images/gallery-bedroom-detail.jpg',
-          alt: '3BHK neatly prepared bed with fresh linens',
-        },
-        {
-          id: '3bhk-3',
-          title: '3BHK AC Bedroom',
-          image: '/images/room-standard-ac.jpg',
-          alt: '3BHK clean air-conditioned bedroom',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/2bhk-3bhk/WhatsApp Image 2026-12-12 at 4.24.09 PM.webp'
+      ),
+      coverAlt: '3BHK cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('2bhk-3bhk', TWO_THREE_BHK_FILES, '3BHK'),
     },
     {
       slug: '4bhk',
@@ -158,28 +191,11 @@ export const siteConfig = {
       priceLabel: '₹4,950 / day',
       description:
         'Spacious 4BHK homestay spaces at ₹4,950 per day, ideal for families and medium-sized groups.',
-      coverImage: '/images/about-homestay.jpg',
-      coverAlt: '4BHK homestay gallery cover thumbnail',
-      photos: [
-        {
-          id: '4bhk-1',
-          title: '4BHK Lounge & Veranda',
-          image: '/images/about-homestay.jpg',
-          alt: '4BHK homestay living area and welcoming veranda',
-        },
-        {
-          id: '4bhk-2',
-          title: '4BHK Master Suite',
-          image: '/images/hero-room.jpg',
-          alt: '4BHK air-conditioned master bedroom',
-        },
-        {
-          id: '4bhk-3',
-          title: '4BHK Common Dining Area',
-          image: '/images/gallery-common.jpg',
-          alt: '4BHK common dining and sitting area',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/4bhk/WhatsApp Image 2026-12-12 at 4.28.15 PM.webp'
+      ),
+      coverAlt: '4BHK cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('4bhk', FOUR_BHK_FILES, '4BHK'),
     },
     {
       slug: '5bhk',
@@ -187,28 +203,11 @@ export const siteConfig = {
       priceLabel: '₹5,950 / day',
       description:
         'Generous 5BHK layout at ₹5,950 per day with comfortable rooms and welcoming shared spaces.',
-      coverImage: '/images/gallery-common.jpg',
-      coverAlt: '5BHK homestay gallery cover thumbnail',
-      photos: [
-        {
-          id: '5bhk-1',
-          title: '5BHK Dining & Lounge',
-          image: '/images/gallery-common.jpg',
-          alt: '5BHK bright common dining and sitting area',
-        },
-        {
-          id: '5bhk-2',
-          title: '5BHK Family Suite',
-          image: '/images/room-family-ac.jpg',
-          alt: '5BHK spacious air-conditioned family bedroom',
-        },
-        {
-          id: '5bhk-3',
-          title: '5BHK Deluxe AC Room',
-          image: '/images/room-deluxe-ac.jpg',
-          alt: '5BHK comfortable deluxe AC room',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/4bhk/WhatsApp Image 2026-12-12 at 4.28.17 PM.webp'
+      ),
+      coverAlt: '5BHK cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('4bhk', FOUR_BHK_FILES, '5BHK'),
     },
     {
       slug: '7bhk',
@@ -216,34 +215,11 @@ export const siteConfig = {
       priceLabel: '₹7,950 / day',
       description:
         'Spacious 7BHK homestay accommodation at ₹7,950 per day for large families, events, and group stays.',
-      coverImage: '/images/gallery-exterior.jpg',
-      coverAlt: '7BHK homestay gallery cover thumbnail',
-      photos: [
-        {
-          id: '7bhk-1',
-          title: '7BHK Property Exterior',
-          image: '/images/gallery-exterior.jpg',
-          alt: '7BHK exterior view of Richards Homestay -Thiruvalla',
-        },
-        {
-          id: '7bhk-2',
-          title: '7BHK Veranda & Reception',
-          image: '/images/about-homestay.jpg',
-          alt: '7BHK welcoming veranda and lounge at Richards Homestay -Thiruvalla',
-        },
-        {
-          id: '7bhk-3',
-          title: '7BHK Common Dining Area',
-          image: '/images/gallery-common.jpg',
-          alt: '7BHK spacious common dining and gathering area',
-        },
-        {
-          id: '7bhk-4',
-          title: '7BHK Group AC Suite',
-          image: '/images/room-family-ac.jpg',
-          alt: '7BHK spacious air-conditioned group bedroom',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/7bhk/WhatsApp Image 2026-12-12 at 4.32.00 PM.webp'
+      ),
+      coverAlt: '7BHK cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('7bhk', SEVEN_BHK_FILES, '7BHK'),
     },
     {
       slug: '11bhk',
@@ -251,34 +227,11 @@ export const siteConfig = {
       priceLabel: '₹16,000 / day',
       description:
         'Complete 11BHK homestay property at ₹16,000 per day for weddings, family gatherings, and large group stays.',
-      coverImage: '/images/hero-room.jpg',
-      coverAlt: '11BHK homestay gallery cover thumbnail',
-      photos: [
-        {
-          id: '11bhk-1',
-          title: '11BHK Master Bedroom',
-          image: '/images/hero-room.jpg',
-          alt: '11BHK air-conditioned master bedroom',
-        },
-        {
-          id: '11bhk-2',
-          title: '11BHK Property Exterior',
-          image: '/images/gallery-exterior.jpg',
-          alt: '11BHK full exterior view of Richards Homestay -Thiruvalla',
-        },
-        {
-          id: '11bhk-3',
-          title: '11BHK Common Dining & Lounge',
-          image: '/images/gallery-common.jpg',
-          alt: '11BHK spacious common dining and lounge area',
-        },
-        {
-          id: '11bhk-4',
-          title: '11BHK Group AC Suites',
-          image: '/images/room-family-ac.jpg',
-          alt: '11BHK group air-conditioned bedroom suite',
-        },
-      ],
+      coverImage: encodeURI(
+        '/images/gallery/7bhk/WhatsApp Image 2026-12-12 at 4.32.04 PM.webp'
+      ),
+      coverAlt: '11BHK cover photo at Richards Homestay -Thiruvalla',
+      photos: buildFolderPhotos('7bhk', SEVEN_BHK_FILES, '11BHK'),
     },
   ],
 
