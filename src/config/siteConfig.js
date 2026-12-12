@@ -27,11 +27,11 @@ export const siteConfig = {
     phoneHref: 'tel:+919187336744',
     whatsappNumber: '919187336744',
     addressLine1: 'Amalloor - Manjadi Road',
-    addressLine2: 'Manjadi, Kerala 689105',
+    addressLine2: 'Manjadi, Thiruvalla, Kerala 689105',
     googleMapsLink:
-      'https://www.google.com/maps/search/?api=1&query=Amalloor+Manjadi+Road,+Manjadi,+Kerala+689105',
+      'https://www.google.com/maps/search/?api=1&query=Amalloor+Manjadi+Road,+Manjadi,+Thiruvalla,+Kerala+689105',
     googleMapsEmbedUrl:
-      'https://maps.google.com/maps?q=Amalloor%20Manjadi%20Road,%20Manjadi,%20Kerala%20689105&t=&z=15&ie=UTF8&iwloc=&output=embed',
+      'https://maps.google.com/maps?q=Amalloor%20Manjadi%20Road,%20Manjadi,%20Thiruvalla,%20Kerala%20689105&t=&z=15&ie=UTF8&iwloc=&output=embed',
   },
 
   hero: {
