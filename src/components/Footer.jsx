@@ -33,7 +33,7 @@ export default function Footer({ onNavigateSection }) {
                   {siteConfig.brand.shortName}
                 </span>
                 <span className="block text-[11px] font-medium uppercase tracking-wider text-peach-200">
-                  Affordable AC Rooms • Est. 2026
+                  Affordable AC Rooms
                 </span>
               </div>
             </a>
