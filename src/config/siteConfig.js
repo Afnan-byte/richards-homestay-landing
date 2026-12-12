@@ -62,9 +62,9 @@ export const siteConfig = {
     {
       slug: 'ac-rooms',
       title: 'AC Rooms',
-      priceLabel: 'Just ₹1,350',
+      priceLabel: '₹1,350 / day',
       description:
-        'Clean, peaceful air-conditioned rooms starting at just ₹1,350 for restful and affordable stays.',
+        'Clean, peaceful air-conditioned rooms at ₹1,350 per day for restful and affordable stays.',
       coverImage: '/images/room-standard-ac.jpg',
       coverAlt: 'AC Rooms cover thumbnail',
       photos: [
@@ -95,42 +95,40 @@ export const siteConfig = {
       ],
     },
     {
-      slug: '4bhk',
-      title: '4BHK',
-      // Replace with your 4BHK rate when ready (e.g. 'Just ₹X,XXX')
-      priceLabel: 'Contact for Price',
+      slug: '2bhk',
+      title: '2BHK',
+      priceLabel: '₹2,950 / day',
       description:
-        'Spacious 4BHK homestay spaces ideal for families and medium-sized groups.',
-      coverImage: '/images/about-homestay.jpg',
-      coverAlt: '4BHK homestay gallery cover thumbnail',
+        'Cozy, well-maintained 2BHK accommodation at ₹2,950 per day, ideal for couples and small families.',
+      coverImage: '/images/room-deluxe-ac.jpg',
+      coverAlt: '2BHK homestay gallery cover thumbnail',
       photos: [
         {
-          id: '4bhk-1',
-          title: '4BHK Lounge & Veranda',
+          id: '2bhk-1',
+          title: '2BHK Master AC Bedroom',
+          image: '/images/room-deluxe-ac.jpg',
+          alt: '2BHK air-conditioned master bedroom',
+        },
+        {
+          id: '2bhk-2',
+          title: '2BHK Second Bedroom',
+          image: '/images/room-standard-ac.jpg',
+          alt: '2BHK comfortable second bedroom',
+        },
+        {
+          id: '2bhk-3',
+          title: '2BHK Lounge Area',
           image: '/images/about-homestay.jpg',
-          alt: '4BHK homestay living area and welcoming veranda',
-        },
-        {
-          id: '4bhk-2',
-          title: '4BHK Master Suite',
-          image: '/images/hero-room.jpg',
-          alt: '4BHK air-conditioned master bedroom',
-        },
-        {
-          id: '4bhk-3',
-          title: '4BHK Common Dining Area',
-          image: '/images/gallery-common.jpg',
-          alt: '4BHK common dining and sitting area',
+          alt: '2BHK welcoming lounge area',
         },
       ],
     },
     {
       slug: '3bhk',
       title: '3BHK',
-      // Replace with your 3BHK rate when ready (e.g. 'Just ₹X,XXX')
-      priceLabel: 'Contact for Price',
+      priceLabel: '₹3,450 / day',
       description:
-        'Comfortable 3BHK accommodation tailored for family trips and relaxed stays.',
+        'Comfortable 3BHK accommodation at ₹3,450 per day, tailored for family trips and relaxed stays.',
       coverImage: '/images/room-family-ac.jpg',
       coverAlt: '3BHK homestay gallery cover thumbnail',
       photos: [
@@ -155,12 +153,40 @@ export const siteConfig = {
       ],
     },
     {
+      slug: '4bhk',
+      title: '4BHK',
+      priceLabel: '₹4,950 / day',
+      description:
+        'Spacious 4BHK homestay spaces at ₹4,950 per day, ideal for families and medium-sized groups.',
+      coverImage: '/images/about-homestay.jpg',
+      coverAlt: '4BHK homestay gallery cover thumbnail',
+      photos: [
+        {
+          id: '4bhk-1',
+          title: '4BHK Lounge & Veranda',
+          image: '/images/about-homestay.jpg',
+          alt: '4BHK homestay living area and welcoming veranda',
+        },
+        {
+          id: '4bhk-2',
+          title: '4BHK Master Suite',
+          image: '/images/hero-room.jpg',
+          alt: '4BHK air-conditioned master bedroom',
+        },
+        {
+          id: '4bhk-3',
+          title: '4BHK Common Dining Area',
+          image: '/images/gallery-common.jpg',
+          alt: '4BHK common dining and sitting area',
+        },
+      ],
+    },
+    {
       slug: '5bhk',
       title: '5BHK',
-      // Replace with your 5BHK rate when ready (e.g. 'Just ₹X,XXX')
-      priceLabel: 'Contact for Price',
+      priceLabel: '₹5,950 / day',
       description:
-        'Generous 5BHK layout with comfortable rooms and welcoming shared spaces.',
+        'Generous 5BHK layout at ₹5,950 per day with comfortable rooms and welcoming shared spaces.',
       coverImage: '/images/gallery-common.jpg',
       coverAlt: '5BHK homestay gallery cover thumbnail',
       photos: [
@@ -187,10 +213,9 @@ export const siteConfig = {
     {
       slug: '7bhk',
       title: '7BHK',
-      // Replace with your 7BHK rate when ready (e.g. 'Just ₹X,XXX')
-      priceLabel: 'Contact for Price',
+      priceLabel: '₹7,950 / day',
       description:
-        'Full 7BHK homestay accommodation for large families, events, and group stays.',
+        'Spacious 7BHK homestay accommodation at ₹7,950 per day for large families, events, and group stays.',
       coverImage: '/images/gallery-exterior.jpg',
       coverAlt: '7BHK homestay gallery cover thumbnail',
       photos: [
@@ -217,6 +242,41 @@ export const siteConfig = {
           title: '7BHK Group AC Suite',
           image: '/images/room-family-ac.jpg',
           alt: '7BHK spacious air-conditioned group bedroom',
+        },
+      ],
+    },
+    {
+      slug: '11bhk',
+      title: '11BHK',
+      priceLabel: '₹16,000 / day',
+      description:
+        'Complete 11BHK homestay property at ₹16,000 per day for weddings, family gatherings, and large group stays.',
+      coverImage: '/images/hero-room.jpg',
+      coverAlt: '11BHK homestay gallery cover thumbnail',
+      photos: [
+        {
+          id: '11bhk-1',
+          title: '11BHK Master Bedroom',
+          image: '/images/hero-room.jpg',
+          alt: '11BHK air-conditioned master bedroom',
+        },
+        {
+          id: '11bhk-2',
+          title: '11BHK Property Exterior',
+          image: '/images/gallery-exterior.jpg',
+          alt: '11BHK full exterior view of Richards Homestay -Thiruvalla',
+        },
+        {
+          id: '11bhk-3',
+          title: '11BHK Common Dining & Lounge',
+          image: '/images/gallery-common.jpg',
+          alt: '11BHK spacious common dining and lounge area',
+        },
+        {
+          id: '11bhk-4',
+          title: '11BHK Group AC Suites',
+          image: '/images/room-family-ac.jpg',
+          alt: '11BHK group air-conditioned bedroom suite',
         },
       ],
     },

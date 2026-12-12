@@ -14,8 +14,8 @@ export default function GallerySection({ onOpenCategory }) {
             Explore Our Homestay
           </h2>
           <p className="mt-3 text-base text-timber-800/80">
-            Click any thumbnail below to open the dedicated gallery for AC
-            Rooms, 4BHK, 3BHK, 5BHK, or 7BHK.
+            Click any thumbnail below to view photos and pricing for AC Rooms,
+            2BHK, 3BHK, 4BHK, 5BHK, 7BHK, or 11BHK stays.
           </p>
         </Reveal>
 
