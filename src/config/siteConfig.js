@@ -50,7 +50,7 @@ export const siteConfig = {
       'Richards Homestay -Thiruvalla offers comfortable and affordable accommodation for travellers, families, and guests. Enjoy a relaxing stay with essential facilities, friendly hospitality, and comfortable AC rooms.',
     highlights: [
       'Peaceful, home-like atmosphere for solo travellers & families',
-      'Clean, well-maintained air-conditioned rooms',
+      'Affordable AC rooms, clean and well-maintained',
       'Essential facilities and attentive host hospitality',
     ],
     image: '/images/about-homestay.jpg',
@@ -64,7 +64,7 @@ export const siteConfig = {
       title: 'AC Rooms',
       priceLabel: '₹1,350 / day',
       description:
-        'Clean, peaceful air-conditioned rooms at ₹1,350 per day for restful and affordable stays.',
+        'Affordable AC rooms at ₹1,350 per day — clean, peaceful, and designed for restful stays.',
       coverImage: '/images/room-standard-ac.jpg',
       coverAlt: 'AC Rooms cover thumbnail',
       photos: [

@@ -21,7 +21,7 @@ export default function AboutSection() {
                   {siteConfig.brand.shortName}
                 </p>
                 <p className="text-xs font-medium text-timber-600">
-                  Warm Hospitality • Clean AC Rooms
+                  Warm Hospitality • Affordable AC Rooms
                 </p>
               </div>
             </div>
