@@ -33,7 +33,7 @@ export default function GoogleReviewsSection() {
   const { googleProfileUrl, subtitle, items } = siteConfig.googleReviews;
 
   return (
-    <section id="reviews" className="bg-cream-100/75 py-20 sm:py-24">
+    <section id="reviews" className="bg-cream-100/75 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-cream-200 bg-white p-6 shadow-card sm:flex-row sm:items-center sm:p-8">
@@ -55,7 +55,7 @@ export default function GoogleReviewsSection() {
               href={googleProfileUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-timber-800 px-6 py-3 text-sm font-semibold text-cream-50 shadow-sm transition-colors hover:bg-timber-700"
+              className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-full bg-timber-800 px-6 py-3 text-sm font-semibold text-cream-50 shadow-sm transition-colors hover:bg-timber-700 sm:w-auto"
             >
               <span>View on Google</span>
               <ExternalLink className="h-4 w-4 text-peach-200" aria-hidden="true" />

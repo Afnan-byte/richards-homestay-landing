@@ -86,7 +86,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="bg-cream-50 py-20 sm:py-24">
+    <section id="contact" className="bg-cream-50 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-peach-500">
@@ -119,13 +119,13 @@ export default function ContactSection() {
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-peach-100 text-timber-800">
                     <Phone className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs font-semibold uppercase tracking-wider text-timber-600">
                       Phone
                     </p>
                     <a
                       href={siteConfig.contact.phoneHref}
-                      className="mt-0.5 block text-base font-semibold text-timber-900 hover:text-peach-500"
+                      className="mt-0.5 block break-all text-base font-semibold text-timber-900 hover:text-peach-500 sm:break-normal"
                     >
                       {siteConfig.contact.phoneDisplay}
                     </a>
@@ -137,11 +137,11 @@ export default function ContactSection() {
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-peach-100 text-timber-800">
                     <MapPin className="h-5 w-5" aria-hidden="true" />
                   </span>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs font-semibold uppercase tracking-wider text-timber-600">
                       Address
                     </p>
-                    <p className="mt-0.5 text-sm font-medium leading-relaxed text-timber-900">
+                    <p className="mt-0.5 break-words text-sm font-medium leading-relaxed text-timber-900">
                       {siteConfig.contact.addressLine1}
                       <br />
                       {siteConfig.contact.addressLine2}
@@ -174,7 +174,7 @@ export default function ContactSection() {
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
                   />
-                  <div className="flex items-center justify-between gap-3 border-t border-cream-200 bg-cream-50/70 px-5 py-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-t border-cream-200 bg-cream-50/70 px-4 py-3 sm:px-5">
                     <span className="text-xs font-medium text-timber-800">
                       {siteConfig.contact.addressLine1},{' '}
                       {siteConfig.contact.addressLine2}
@@ -300,7 +300,7 @@ export default function ContactSection() {
                     min={todayStr}
                     value={form.checkIn}
                     onChange={handleChange('checkIn')}
-                    className={`mt-1.5 w-full rounded-xl border bg-cream-50/70 px-4 py-3 text-sm text-timber-900 focus:bg-white focus:outline-none focus:ring-2 ${
+                    className={`mt-1.5 w-full min-w-0 rounded-xl border bg-cream-50/70 px-4 py-3 text-sm text-timber-900 focus:bg-white focus:outline-none focus:ring-2 ${
                       errors.checkIn
                         ? 'border-red-400 focus:ring-red-200'
                         : 'border-cream-300 focus:border-timber-700 focus:ring-peach-100'
@@ -327,7 +327,7 @@ export default function ContactSection() {
                     min={form.checkIn || todayStr}
                     value={form.checkOut}
                     onChange={handleChange('checkOut')}
-                    className={`mt-1.5 w-full rounded-xl border bg-cream-50/70 px-4 py-3 text-sm text-timber-900 focus:bg-white focus:outline-none focus:ring-2 ${
+                    className={`mt-1.5 w-full min-w-0 rounded-xl border bg-cream-50/70 px-4 py-3 text-sm text-timber-900 focus:bg-white focus:outline-none focus:ring-2 ${
                       errors.checkOut
                         ? 'border-red-400 focus:ring-red-200'
                         : 'border-cream-300 focus:border-timber-700 focus:ring-peach-100'

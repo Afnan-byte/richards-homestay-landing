@@ -36,16 +36,16 @@ export default function Navbar({ onNavigateSection }) {
         {/* Brand */}
         <a
           href="/#home"
-          className="group flex items-center gap-3 focus:outline-none"
+          className="group flex min-w-0 items-center gap-2.5 focus:outline-none sm:gap-3"
           onClick={(e) => handleLinkClick(e, '#home')}
         >
           <img
             src={siteConfig.brand.logo}
             alt={`${siteConfig.brand.navbarName} logo`}
-            className="h-11 w-11 rounded-full object-cover ring-1 ring-timber-200 shadow-sm transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12"
+            className="h-10 w-10 shrink-0 rounded-full object-cover ring-1 ring-timber-200 shadow-sm transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12"
           />
-          <div className="leading-tight">
-            <span className="block font-display text-base font-extrabold tracking-tight text-timber-900 sm:text-lg lg:text-xl">
+          <div className="min-w-0 leading-tight">
+            <span className="block truncate font-display text-sm font-extrabold tracking-tight text-timber-900 sm:text-lg lg:text-xl">
               {siteConfig.brand.navbarName}
             </span>
             <span className="hidden text-[11px] font-medium uppercase tracking-wider text-timber-600 sm:block">
@@ -54,32 +54,32 @@ export default function Navbar({ onNavigateSection }) {
           </div>
         </a>
 
-        {/* Desktop Links + Visible Plain-Text Phone */}
-        <div className="hidden items-center gap-7 md:flex">
+        {/* Desktop Links + Visible Plain-Text Phone (lg+ so tablets use clean drawer without crowding) */}
+        <div className="hidden items-center gap-5 lg:flex xl:gap-7">
           {siteConfig.navLinks.map((link) => (
             <a
               key={link.href}
               href={`/${link.href}`}
               onClick={(e) => handleLinkClick(e, link.href)}
-              className="text-sm font-semibold text-timber-800 transition-colors hover:text-peach-500"
+              className="whitespace-nowrap text-sm font-semibold text-timber-800 transition-colors hover:text-peach-500"
             >
               {link.label}
             </a>
           ))}
           <a
             href={siteConfig.contact.phoneHref}
-            className="inline-flex items-center gap-1.5 rounded-full border border-timber-200 bg-white px-4 py-2 text-sm font-semibold text-timber-900 shadow-sm transition-colors hover:border-timber-800 hover:bg-cream-100"
+            className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-timber-200 bg-white px-4 py-2 text-sm font-semibold text-timber-900 shadow-sm transition-colors hover:border-timber-800 hover:bg-cream-100"
           >
             <Phone className="h-4 w-4 text-timber-700" aria-hidden="true" />
             <span>{siteConfig.contact.phoneDisplay}</span>
           </a>
         </div>
 
-        {/* Mobile Hamburger */}
+        {/* Mobile / Tablet Hamburger */}
         <button
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg p-2 text-timber-900 transition-colors hover:bg-cream-100 md:hidden"
+          className="inline-flex shrink-0 items-center justify-center rounded-lg p-2 text-timber-900 transition-colors hover:bg-cream-100 lg:hidden"
           aria-expanded={isOpen}
           aria-controls="mobile-menu"
           aria-label={isOpen ? 'Close menu' : 'Open menu'}
@@ -88,10 +88,10 @@ export default function Navbar({ onNavigateSection }) {
         </button>
       </nav>
 
-      {/* Mobile Drawer */}
+      {/* Mobile / Tablet Drawer */}
       <div
         id="mobile-menu"
-        className={`overflow-hidden border-t border-cream-200 bg-cream-50 transition-all duration-300 md:hidden ${
+        className={`overflow-hidden border-t border-cream-200 bg-cream-50 transition-all duration-300 lg:hidden ${
           isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 border-t-transparent'
         }`}
       >

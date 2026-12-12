@@ -4,7 +4,7 @@ import Reveal from './Reveal';
 
 export default function GallerySection({ onOpenCategory }) {
   return (
-    <section id="gallery" className="bg-cream-50 py-20 sm:py-24">
+    <section id="gallery" className="bg-cream-50 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-peach-500">
@@ -56,7 +56,7 @@ export default function GallerySection({ onOpenCategory }) {
                       {category.title}
                     </h3>
                   </div>
-                  <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-peach-300 px-3.5 py-1.5 text-xs font-semibold text-timber-900 shadow-sm transition-transform duration-300 group-hover:translate-x-0.5">
+                  <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-peach-300 px-3 py-1.5 text-xs font-semibold text-timber-900 shadow-sm transition-transform duration-300 group-hover:translate-x-0.5 sm:px-3.5">
                     <span>Open Gallery</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>

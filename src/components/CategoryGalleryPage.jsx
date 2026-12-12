@@ -48,14 +48,14 @@ export default function CategoryGalleryPage({
     lightboxIndex !== null ? category.photos[lightboxIndex] : null;
 
   return (
-    <section className="min-h-[80vh] bg-cream-50 pb-20 pt-28 sm:pt-32">
+    <section className="min-h-[80vh] bg-cream-50 pb-16 pt-24 sm:pb-20 sm:pt-28 lg:pt-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Top Bar: Back + Category Switcher */}
-        <div className="flex flex-wrap items-center justify-between gap-4">
+        <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <button
             type="button"
             onClick={onBackHome}
-            className="inline-flex items-center gap-2 rounded-full border border-cream-300 bg-white px-5 py-2.5 text-sm font-semibold text-timber-900 shadow-sm transition-colors hover:bg-cream-100"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full border border-cream-300 bg-white px-4 py-2 text-xs font-semibold text-timber-900 shadow-sm transition-colors hover:bg-cream-100 sm:px-5 sm:py-2.5 sm:text-sm"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>Back to Home</span>
@@ -98,7 +98,7 @@ export default function CategoryGalleryPage({
               </span>
             )}
           </div>
-          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-timber-900 sm:text-5xl">
+          <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-timber-900 sm:text-4xl lg:text-5xl">
             {category.title} Photos
           </h1>
           <p className="mt-3 text-base leading-relaxed text-timber-800/85 sm:text-lg">
@@ -152,10 +152,10 @@ export default function CategoryGalleryPage({
               rates.
             </p>
           </div>
-          <div className="flex flex-wrap gap-3">
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
             <a
               href={siteConfig.contact.phoneHref}
-              className="inline-flex items-center gap-2 rounded-full border border-timber-800 px-5 py-3 text-sm font-semibold text-timber-900 transition-colors hover:bg-timber-800 hover:text-cream-50"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-timber-800 px-5 py-3 text-sm font-semibold text-timber-900 transition-colors hover:bg-timber-800 hover:text-cream-50 sm:w-auto"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               <span>{siteConfig.contact.phoneDisplay}</span>
@@ -166,7 +166,7 @@ export default function CategoryGalleryPage({
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-timber-800 px-6 py-3 text-sm font-semibold text-cream-50 shadow-sm transition-colors hover:bg-timber-700"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-timber-800 px-6 py-3 text-sm font-semibold text-cream-50 shadow-sm transition-colors hover:bg-timber-700 sm:w-auto"
             >
               <MessageCircle className="h-4 w-4 text-peach-200" aria-hidden="true" />
               <span>Inquire on WhatsApp</span>
@@ -178,14 +178,14 @@ export default function CategoryGalleryPage({
       {/* Lightbox Modal */}
       {activePhoto && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-timber-900/85 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-timber-900/85 p-2.5 backdrop-blur-sm sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-label={activePhoto.title}
           onClick={() => setLightboxIndex(null)}
         >
           <div
-            className="relative w-full max-w-4xl overflow-hidden rounded-3xl bg-cream-50 shadow-2xl"
+            className="relative max-h-[92vh] w-full max-w-4xl overflow-hidden rounded-2xl bg-cream-50 shadow-2xl sm:rounded-3xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button

@@ -4,7 +4,7 @@ import Reveal from './Reveal';
 
 export default function AboutSection() {
   return (
-    <section id="about" className="bg-cream-100/75 py-20 sm:py-24">
+    <section id="about" className="bg-cream-100/75 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Image */}
@@ -16,7 +16,7 @@ export default function AboutSection() {
                 loading="lazy"
                 className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-[1.03]"
               />
-              <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-cream-50/95 px-5 py-3.5 backdrop-blur-md shadow-sm sm:right-auto">
+              <div className="absolute bottom-3 left-3 right-3 rounded-2xl bg-cream-50/95 px-4 py-2.5 backdrop-blur-md shadow-sm sm:bottom-4 sm:left-4 sm:right-auto sm:px-5 sm:py-3.5">
                 <p className="font-display text-base font-bold tracking-tight text-timber-900">
                   {siteConfig.brand.shortName}
                 </p>

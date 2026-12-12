@@ -68,7 +68,7 @@ export default function App() {
     : null;
 
   return (
-    <div className="min-h-screen bg-cream-50 text-timber-900">
+    <div className="min-h-screen overflow-x-hidden bg-cream-50 text-timber-900">
       <Navbar
         onNavigateSection={(href) => navigateHome(href)}
         isSubPage={Boolean(activeCategory)}

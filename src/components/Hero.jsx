@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[88vh] items-center overflow-hidden pt-20"
+      className="relative flex min-h-[78vh] items-center overflow-hidden pt-20 sm:min-h-[85vh]"
     >
       {/* Background Image */}
       <div className="absolute inset-0">
@@ -23,9 +23,9 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 sm:py-24 lg:px-8 lg:py-28">
         <div className="max-w-2xl">
-          <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="font-display text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
             {siteConfig.hero.heading}
           </h1>
 
