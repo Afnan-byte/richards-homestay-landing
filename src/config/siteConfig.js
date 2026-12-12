@@ -213,9 +213,7 @@ export const siteConfig = {
       priceLabel: '₹7,950 / day',
       description:
         'Spacious 7BHK homestay accommodation at ₹7,950 per day for large families, events, and group stays.',
-      coverImage: encodeURI(
-        '/images/gallery/7bhk/WhatsApp Image 2026-12-12 at 4.32.00 PM.webp'
-      ),
+      coverImage: '/images/gallery/7bhk-cover.webp',
       coverAlt: '7BHK cover photo at Richards Homestay -Thiruvalla',
       photos: buildFolderPhotos('7bhk', SEVEN_BHK_FILES, '7BHK'),
     },
