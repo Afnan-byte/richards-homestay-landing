@@ -179,9 +179,7 @@ export const siteConfig = {
       priceLabel: '₹3,450 / day',
       description:
         'Comfortable 3BHK accommodation at ₹3,450 per day, tailored for family trips and relaxed stays.',
-      coverImage: encodeURI(
-        '/images/gallery/2bhk-3bhk/WhatsApp Image 2026-12-12 at 4.24.09 PM.webp'
-      ),
+      coverImage: '/images/gallery/3bhk-cover.webp',
       coverAlt: '3BHK cover photo at Richards Homestay -Thiruvalla',
       photos: buildFolderPhotos('2bhk-3bhk', TWO_THREE_BHK_FILES, '3BHK'),
     },
