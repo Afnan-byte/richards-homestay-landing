@@ -155,7 +155,7 @@ export default function CategoryGalleryPage({
             </a>
             <a
               href={getWhatsAppUrl(
-                `Hello Richard's Home Stay, I would like to inquire about ${category.title} availability and rates.`
+                `Hello ${siteConfig.brand.shortName}, I would like to inquire about ${category.title} availability and rates.`
               )}
               target="_blank"
               rel="noopener noreferrer"

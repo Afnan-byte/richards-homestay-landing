@@ -1,6 +1,6 @@
-# Richard's Home Stay & Affordable AC Rooms
+# Richards Homestay -Thiruvalla
 
-A modern, responsive React + Vite + Tailwind CSS website for **Richard's Home Stay & Affordable AC Rooms**, styled in a warm cream, sunset peach, timber brown, and slate roof palette matching the brand logo.
+A modern, responsive React + Vite + Tailwind CSS website for **Richards Homestay -Thiruvalla**, styled in a warm cream, sunset peach, timber brown, and slate roof palette matching the brand logo.
 
 ## Project Structure
 

@@ -70,7 +70,7 @@ export default function ContactSection() {
     if (!validate()) return;
 
     const inquiryText = [
-      "Hello Richard's Home Stay, I would like to inquire about stay availability:",
+      `Hello ${siteConfig.brand.shortName}, I would like to inquire about stay availability:`,
       `Name: ${form.name.trim()}`,
       `Phone: ${form.phone.trim()}`,
       `Check-in: ${form.checkIn}`,
@@ -168,7 +168,7 @@ export default function ContactSection() {
               {siteConfig.contact.googleMapsEmbedUrl ? (
                 <div className="flex flex-1 flex-col">
                   <iframe
-                    title="Richard's Home Stay Location"
+                    title={`${siteConfig.brand.shortName} Location`}
                     src={siteConfig.contact.googleMapsEmbedUrl}
                     className="h-64 w-full flex-1 border-0"
                     loading="lazy"

@@ -1,5 +1,5 @@
 /**
- * Central Business Configuration for Richard's Home Stay & Affordable AC Rooms
+ * Central Business Configuration for Richards Homestay -Thiruvalla
  * ---------------------------------------------------------------------------
  * Edit this file to update phone numbers, WhatsApp number, address,
  * category galleries, Google reviews, and images across the site.
@@ -7,9 +7,9 @@
 
 export const siteConfig = {
   brand: {
-    shortName: "Richard's Home Stay",
+    shortName: 'Richards Homestay -Thiruvalla',
     navbarName: 'Richards Homestay -Thiruvalla',
-    fullName: "Richard's Home Stay & Affordable AC Rooms",
+    fullName: 'Richards Homestay -Thiruvalla',
     tagline: 'Comfortable Stay, Affordable Price.',
     logo: '/images/logo.jpg',
     footerDescription:
@@ -18,7 +18,7 @@ export const siteConfig = {
 
   whatsapp: {
     defaultMessage:
-      "Hello Richard's Home Stay, I would like to inquire about stay availability and room rates.",
+      'Hello Richards Homestay -Thiruvalla, I would like to inquire about stay availability and room rates.',
   },
 
   contact: {
@@ -37,23 +37,23 @@ export const siteConfig = {
   hero: {
     heading: 'Comfortable Stay, Affordable Price.',
     subheading:
-      "Comfortable AC rooms at just ₹1,350 — enjoy a clean, peaceful, and welcoming stay at Richard's Home Stay.",
+      'Comfortable AC rooms at just ₹1,350 — enjoy a clean, peaceful, and welcoming stay at Richards Homestay -Thiruvalla.',
     image: '/images/hero-room.jpg',
-    imageAlt: "Bright and comfortable air-conditioned bedroom at Richard's Home Stay",
+    imageAlt: 'Bright and comfortable air-conditioned bedroom at Richards Homestay -Thiruvalla',
   },
 
   about: {
     eyebrow: 'About Us',
-    heading: "Welcome to Richard's Home Stay",
+    heading: 'Welcome to Richards Homestay -Thiruvalla',
     description:
-      "Richard's Home Stay offers comfortable and affordable accommodation for travellers, families, and guests. Enjoy a relaxing stay with essential facilities, friendly hospitality, and comfortable AC rooms.",
+      'Richards Homestay -Thiruvalla offers comfortable and affordable accommodation for travellers, families, and guests. Enjoy a relaxing stay with essential facilities, friendly hospitality, and comfortable AC rooms.',
     highlights: [
       'Peaceful, home-like atmosphere for solo travellers & families',
       'Clean, well-maintained air-conditioned rooms',
       'Essential facilities and attentive host hospitality',
     ],
     image: '/images/about-homestay.jpg',
-    imageAlt: "Warm and welcoming reception lounge at Richard's Home Stay",
+    imageAlt: 'Warm and welcoming reception lounge at Richards Homestay -Thiruvalla',
   },
 
   // Dedicated gallery sections (clicking any thumbnail opens /gallery/<slug>)
@@ -188,13 +188,13 @@ export const siteConfig = {
           id: '7bhk-1',
           title: '7BHK Property Exterior',
           image: '/images/gallery-exterior.jpg',
-          alt: "7BHK exterior view of Richard's Home Stay",
+          alt: '7BHK exterior view of Richards Homestay -Thiruvalla',
         },
         {
           id: '7bhk-2',
           title: '7BHK Veranda & Reception',
           image: '/images/about-homestay.jpg',
-          alt: "7BHK welcoming veranda and lounge at Richard's Home Stay",
+          alt: '7BHK welcoming veranda and lounge at Richards Homestay -Thiruvalla',
         },
         {
           id: '7bhk-3',
@@ -215,7 +215,7 @@ export const siteConfig = {
   googleReviews: {
     // Direct link to your Google Business Profile reviews
     googleProfileUrl:
-      'https://www.google.com/maps/search/?api=1&query=Richard%27s+Home+Stay+Manjadi+Kerala+689105',
+      'https://www.google.com/maps/search/?api=1&query=Richards+Homestay+Thiruvalla+Manjadi+Kerala+689105',
     subtitle: 'Read verified guest feedback or share your stay experience on Google.',
     // Optional: add verified reviews copied from your Google Business Profile
     items: [],
