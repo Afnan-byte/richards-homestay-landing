@@ -106,11 +106,25 @@ export const siteConfig = {
       alt: '5BHK bright common dining and sitting area',
     },
     {
+      id: 'gal-5bhk-2',
+      title: '5BHK Family Bedroom',
+      category: '5BHK',
+      image: '/images/room-family-ac.jpg',
+      alt: '5BHK spacious air-conditioned family bedroom',
+    },
+    {
       id: 'gal-7bhk-1',
       title: '7BHK Full Property View',
       category: '7BHK',
       image: '/images/gallery-exterior.jpg',
       alt: "7BHK exterior view of Richard's Home Stay",
+    },
+    {
+      id: 'gal-7bhk-2',
+      title: '7BHK Veranda & Reception',
+      category: '7BHK',
+      image: '/images/about-homestay.jpg',
+      alt: "7BHK welcoming veranda and lounge at Richard's Home Stay",
     },
   ],
 
