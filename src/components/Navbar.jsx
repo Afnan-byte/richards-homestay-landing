@@ -41,12 +41,12 @@ export default function Navbar({ onNavigateSection }) {
         >
           <img
             src={siteConfig.brand.logo}
-            alt={`${siteConfig.brand.shortName} logo`}
+            alt={`${siteConfig.brand.navbarName} logo`}
             className="h-11 w-11 rounded-full object-cover ring-1 ring-timber-200 shadow-sm transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12"
           />
           <div className="leading-tight">
-            <span className="block font-display text-lg font-extrabold tracking-tight text-timber-900 sm:text-xl">
-              {siteConfig.brand.shortName}
+            <span className="block font-display text-base font-extrabold tracking-tight text-timber-900 sm:text-lg lg:text-xl">
+              {siteConfig.brand.navbarName}
             </span>
             <span className="hidden text-[11px] font-medium uppercase tracking-wider text-timber-600 sm:block">
               Affordable AC Rooms

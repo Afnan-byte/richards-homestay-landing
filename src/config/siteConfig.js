@@ -8,6 +8,7 @@
 export const siteConfig = {
   brand: {
     shortName: "Richard's Home Stay",
+    navbarName: 'Richards Homestay -Thiruvalla',
     fullName: "Richard's Home Stay & Affordable AC Rooms",
     tagline: 'Comfortable Stay, Affordable Price.',
     logo: '/images/logo.jpg',
