@@ -87,10 +87,17 @@ export default function CategoryGalleryPage({
 
         {/* Category Header */}
         <div className="mt-10 max-w-3xl">
-          <span className="inline-block rounded-full bg-peach-100 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-timber-800">
-            {category.title} Gallery • {category.photos.length}{' '}
-            {category.photos.length === 1 ? 'Photo' : 'Photos'}
-          </span>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <span className="inline-block rounded-full bg-peach-100 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-timber-800">
+              {category.title} Gallery • {category.photos.length}{' '}
+              {category.photos.length === 1 ? 'Photo' : 'Photos'}
+            </span>
+            {category.priceLabel && (
+              <span className="inline-block rounded-full bg-peach-300 px-3.5 py-1 text-xs font-bold text-timber-900">
+                {category.priceLabel}
+              </span>
+            )}
+          </div>
           <h1 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-timber-900 sm:text-5xl">
             {category.title} Photos
           </h1>

@@ -61,8 +61,9 @@ export const siteConfig = {
     {
       slug: 'ac-rooms',
       title: 'AC Rooms',
+      priceLabel: 'Just ₹1,350',
       description:
-        'Clean, peaceful air-conditioned rooms designed for restful and affordable stays.',
+        'Clean, peaceful air-conditioned rooms starting at just ₹1,350 for restful and affordable stays.',
       coverImage: '/images/room-standard-ac.jpg',
       coverAlt: 'AC Rooms cover thumbnail',
       photos: [
@@ -95,6 +96,8 @@ export const siteConfig = {
     {
       slug: '4bhk',
       title: '4BHK',
+      // Replace with your 4BHK rate when ready (e.g. 'Just ₹X,XXX')
+      priceLabel: 'Contact for Price',
       description:
         'Spacious 4BHK homestay spaces ideal for families and medium-sized groups.',
       coverImage: '/images/about-homestay.jpg',
@@ -123,6 +126,8 @@ export const siteConfig = {
     {
       slug: '3bhk',
       title: '3BHK',
+      // Replace with your 3BHK rate when ready (e.g. 'Just ₹X,XXX')
+      priceLabel: 'Contact for Price',
       description:
         'Comfortable 3BHK accommodation tailored for family trips and relaxed stays.',
       coverImage: '/images/room-family-ac.jpg',
@@ -151,6 +156,8 @@ export const siteConfig = {
     {
       slug: '5bhk',
       title: '5BHK',
+      // Replace with your 5BHK rate when ready (e.g. 'Just ₹X,XXX')
+      priceLabel: 'Contact for Price',
       description:
         'Generous 5BHK layout with comfortable rooms and welcoming shared spaces.',
       coverImage: '/images/gallery-common.jpg',
@@ -179,6 +186,8 @@ export const siteConfig = {
     {
       slug: '7bhk',
       title: '7BHK',
+      // Replace with your 7BHK rate when ready (e.g. 'Just ₹X,XXX')
+      priceLabel: 'Contact for Price',
       description:
         'Full 7BHK homestay accommodation for large families, events, and group stays.',
       coverImage: '/images/gallery-exterior.jpg',

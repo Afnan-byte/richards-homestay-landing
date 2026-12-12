@@ -31,13 +31,18 @@ export default function GallerySection({ onOpenCategory }) {
                 }}
                 className="group relative block w-full overflow-hidden rounded-2xl bg-cream-200 text-left shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-soft focus:outline-none focus:ring-2 focus:ring-timber-700"
               >
-                <div className="aspect-[4/3] w-full overflow-hidden">
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <img
                     src={category.coverImage}
                     alt={category.coverAlt}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
+                  {category.priceLabel && (
+                    <span className="absolute left-4 top-4 z-10 inline-flex items-center rounded-full bg-peach-300 px-3.5 py-1 text-xs font-bold text-timber-900 shadow-md">
+                      {category.priceLabel}
+                    </span>
+                  )}
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-timber-900/85 via-timber-900/20 to-transparent opacity-85 transition-opacity duration-300 group-hover:opacity-95" />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5">
